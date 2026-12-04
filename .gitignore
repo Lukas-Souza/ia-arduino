@@ -1,0 +1,47 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Dados e resultados gerados pelo radar
+dataset/
+infracoes/
+modelo/
+registros.csv
+*.keras
+*.h5
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Configuracoes locais e arquivos do sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos vazios/temporarios da raiz
+0)
+GND
+LED
+perna
+pino
+usamos
